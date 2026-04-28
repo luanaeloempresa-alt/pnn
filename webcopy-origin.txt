@@ -1,0 +1,40 @@
+Uri: https://panini-brasil.vercel.app/?adid=1857846165823665&adname=02&adset=1857846198149425&cck=1857846139873297&cname=[01]+[ONGOING]+[DD]+[A]+[PANINI]+[PANINI+CLOCKER+(CR+CLO3)]+[7585234965781446673+-+PF77]+[57]+-+WC+[PUR]&domain=__DOMAIN__&placement=TikTok&search=Panini+clocker+(Cr+clo3)&site=11233001&tiktok_clid=E_C_P_Cs4BK2lnhChQlnwQB4qSFP-HrTftpEyiXk_msJqnxTLtfkGl8kBtcleSxyUlwXn7rU_EyoSxjkSJfdcKU8ZJfesZ4m_z2fZWpKGj8yUzDXt9KM3jA2bm7utZjullDctGfe5OVMeUPShJ8icS4n_yieu3MQ9DOeSlVTjbda1A9JbAbr9bK9oNZjZvmTT1Km3vLX1Pj2kcBT_2xWBPbox9SaVZQo6JNY0tBUGO_VlR7A_s4WclrzxSl_NZie6xsbIt_BTBYJ79BGQEL3Y4h9Nwr6ASBHYyLjA&ttclid=E_C_P_CuQBVjnYQvQu7-XEOIwoWi0Hmh5fk6ugWOtUL_6mGn1yraTZ4XqKQRagorf8YouHZjIBUUFJLoi7dK4dfNa4ieOAGU8HQHQF2LOnwx5kakYGVt8H2VYeJhogtKwN-ctGmfGsWoMJt8jyylvro12j7OLgSoEVeiJu8e1eT5mN9wxQm3cA3znhZdZnixrNNNJRkAmvKy5aa0_zJr2gZAqSo6IEnKKNzyBQF7xwRDh4scgeIO5l9-vc-dGsQejZW3G0bi6hIfUrTdhJpkcIzFtKvP02SA8r9urgsI2bYG4P2rryOnQXA8XDEgR2Mi4w&type=15&utm_content=Video250-6X0UC7D1A-Cr+clo3&utm_term=57&xgo=18a57a58
+File Name: C:\Downloaded Web Sites\panini-brasil.vercel.app\index.htm
+Content Type: text/html
+
+Uri: https://panini-brasil.vercel.app/images/1alb1box-DhHQnI1N.webp
+File Name: C:\Downloaded Web Sites\panini-brasil.vercel.app\images\1alb1box-DhHQnI1N.webp
+Content Type: image/webp
+
+Uri: https://panini-brasil.vercel.app/images/1alb2box-CzpIAZSQ.webp
+File Name: C:\Downloaded Web Sites\panini-brasil.vercel.app\images\1alb2box-CzpIAZSQ.webp
+Content Type: image/webp
+
+Uri: https://panini-brasil.vercel.app/images/1alb3box-vOgp6SlD.webp
+File Name: C:\Downloaded Web Sites\panini-brasil.vercel.app\images\1alb3box-vOgp6SlD.webp
+Content Type: image/webp
+
+Uri: https://panini-brasil.vercel.app/images/ch2-BURtkCNJ.jpg
+File Name: C:\Downloaded Web Sites\panini-brasil.vercel.app\images\ch2-BURtkCNJ.jpg
+Content Type: image/jpeg
+
+Uri: https://panini-brasil.vercel.app/images/fifa26-DBrPmei8.png
+File Name: C:\Downloaded Web Sites\panini-brasil.vercel.app\images\fifa26-DBrPmei8.png
+Content Type: image/png
+
+Uri: https://panini-brasil.vercel.app/images/logo-panini-256-BiVShRJp.png
+File Name: C:\Downloaded Web Sites\panini-brasil.vercel.app\images\logo-panini-256-BiVShRJp.png
+Content Type: image/png
+
+Uri: https://panini-brasil.vercel.app/images/logo.png
+File Name: C:\Downloaded Web Sites\panini-brasil.vercel.app\images\logo.png
+Content Type: image/png
+
+Uri: https://panini-brasil.vercel.app/js/main.js
+File Name: C:\Downloaded Web Sites\panini-brasil.vercel.app\js\main.js
+Content Type: application/javascript
+
+Uri: https://panini-brasil.vercel.app/style.css
+File Name: C:\Downloaded Web Sites\panini-brasil.vercel.app\style.css
+Content Type: text/css
+
